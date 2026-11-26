@@ -17,7 +17,7 @@ window.SITE = {
     github: "https://github.com/DuongNT1424",
     huggingface: "https://huggingface.co/DuongNTCE",
     photo: "assets/duong.jpg",
-    cv: { vi: "assets/CV_NguyenThaiDuong_VI.pdf", en: "assets/CV_NguyenThaiDuong_EN.pdf" }
+    cv: { vi: "assets/CV_NguyenThaiDuong_EN_VI.pdf", en: "assets/CV_NguyenThaiDuong_EN_VI.pdf" }
   },
 
   projects: [
